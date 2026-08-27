@@ -1,0 +1,20 @@
+{
+  "name": "my-pi-agent",
+  "version": "0.1.0",
+  "description": "Custom Pi package — extensions, skills, prompt templates, and themes for my pi-agent setup.",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "private": true,
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"],
+    "prompts": ["./prompts"],
+    "themes": ["./themes"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}

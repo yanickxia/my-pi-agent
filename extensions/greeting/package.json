@@ -1,0 +1,10 @@
+{
+  "name": "greeting",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Greeting extension — minimal tool/command/event example.",
+  "dependencies": {},
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}
